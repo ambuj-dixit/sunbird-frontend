@@ -1,62 +1,8 @@
-import { useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Label } from "@/components/ui/label";
-import { useToast } from "@/hooks/use-toast";
-import { Phone, Mail, MapPin, Clock, Send, Facebook, Instagram, Youtube, Twitter } from "lucide-react";
+import { Phone, Mail, MapPin, Clock, Facebook, Instagram, Youtube, Twitter } from "lucide-react";
 import { schoolInfo } from "@/data/sampleContent";
 
 export const Contact = () => {
-  const { toast } = useToast();
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    phone: "",
-    subject: "",
-    message: "",
-  });
-  const [isSubmitting, setIsSubmitting] = useState(false);
-
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-
-    // Validation
-    if (!formData.name || !formData.email || !formData.subject || !formData.message) {
-      toast({
-        title: "Error",
-        description: "Please fill in all required fields",
-        variant: "destructive",
-      });
-      return;
-    }
-
-    // Email validation
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRegex.test(formData.email)) {
-      toast({
-        title: "Error",
-        description: "Please enter a valid email address",
-        variant: "destructive",
-      });
-      return;
-    }
-
-    setIsSubmitting(true);
-
-    // Simulate form submission
-    await new Promise((resolve) => setTimeout(resolve, 1500));
-
-    toast({
-      title: "Query Submitted Successfully!",
-      description: "Thank you for contacting us. We'll respond within 24 hours.",
-    });
-
-    setFormData({ name: "", email: "", phone: "", subject: "", message: "" });
-    setIsSubmitting(false);
-  };
-
   const contactDetails = [
     { icon: Phone, label: "Phone", value: schoolInfo.phone, href: `tel:${schoolInfo.phone}` },
     { icon: Mail, label: "Email", value: schoolInfo.email, href: `mailto:${schoolInfo.email}` },
@@ -74,6 +20,8 @@ export const Contact = () => {
   return (
     <div className="min-h-screen py-16">
       <div className="container mx-auto px-4">
+
+        {/* Header */}
         <div className="text-center mb-12">
           <h1 className="text-4xl md:text-5xl font-heading font-bold mb-4">Contact Us</h1>
           <div className="h-1 w-24 bg-primary mx-auto rounded mb-6" />
@@ -83,97 +31,39 @@ export const Contact = () => {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
-          {/* Contact Form */}
+
+          {/* ================= GOOGLE FORM ================= */}
           <Card>
-            <CardContent className="p-8">
-              <h2 className="text-2xl font-heading font-bold mb-6">Send us a Query</h2>
-              <form onSubmit={handleSubmit} className="space-y-4">
-                <div>
-                  <Label htmlFor="name">
-                    Full Name <span className="text-destructive">*</span>
-                  </Label>
-                  <Input
-                    id="name"
-                    placeholder="Enter your name"
-                    value={formData.name}
-                    onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    required
-                  />
-                </div>
-
-                <div>
-                  <Label htmlFor="email">
-                    Email Address <span className="text-destructive">*</span>
-                  </Label>
-                  <Input
-                    id="email"
-                    type="email"
-                    placeholder="your.email@example.com"
-                    value={formData.email}
-                    onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    required
-                  />
-                </div>
-
-                <div>
-                  <Label htmlFor="phone">Phone Number (Optional)</Label>
-                  <Input
-                    id="phone"
-                    type="tel"
-                    placeholder="+91-XXXXXXXXXX"
-                    value={formData.phone}
-                    onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                  />
-                </div>
-
-                <div>
-                  <Label htmlFor="subject">
-                    Subject <span className="text-destructive">*</span>
-                  </Label>
-                  <Input
-                    id="subject"
-                    placeholder="What is your query about?"
-                    value={formData.subject}
-                    onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                    required
-                  />
-                </div>
-
-                <div>
-                  <Label htmlFor="message">
-                    Message <span className="text-destructive">*</span>
-                  </Label>
-                  <Textarea
-                    id="message"
-                    placeholder="Tell us more about your query..."
-                    className="min-h-[150px]"
-                    value={formData.message}
-                    onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    required
-                  />
-                </div>
-
-                <Button type="submit" className="w-full" size="lg" disabled={isSubmitting}>
-                  <Send className="mr-2 h-5 w-5" />
-                  {isSubmitting ? "Sending..." : "Submit Query"}
-                </Button>
-              </form>
+            <CardContent className="p-0">
+              <div className="w-full h-[700px] sm:h-[760px] md:h-[800px] lg:h-[830px] overflow-hidden rounded-lg">
+                <iframe
+                  src="https://docs.google.com/forms/d/e/1FAIpQLSflrLJ1r94o2avxoV7Aleu8006mFPWL_CH9Y7qjVR0v-jLeiQ/viewform?embedded=true"
+                  className="w-full h-full rounded-lg border-0"
+                  loading="lazy"
+                  title="Enquiry Form"
+                />
+              </div>
             </CardContent>
           </Card>
 
-          {/* Contact Information */}
+          {/* ================= RIGHT SIDE CONTENT ================= */}
           <div className="space-y-6">
+
+            {/* Contact Info */}
             <Card>
-              <CardContent className="p-8">
+              <CardContent className="p-2">
                 <h2 className="text-2xl font-heading font-bold mb-6">Contact Information</h2>
+
                 <div className="space-y-4">
                   {contactDetails.map((detail, index) => (
                     <div key={index} className="flex items-start gap-4">
-                      <div className="h-12 w-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+                      <div className="h-12 w-12 rounded-full bg-primary/10 flex items-center justify-center">
                         <detail.icon className="h-6 w-6 text-primary" />
                       </div>
+
                       <div className="flex-1">
                         <p className="font-semibold mb-1">{detail.label}</p>
+
                         {detail.href ? (
                           <a
                             href={detail.href}
@@ -219,15 +109,15 @@ export const Contact = () => {
                   src={schoolInfo.mapEmbedUrl}
                   width="100%"
                   height="300"
-                  style={{ border: 0 }}
+                  className="w-full border-0 rounded-b-lg"
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Sun Bird Education Center location"
-                  className="rounded-b-lg"
+                  title="School Location"
                 />
               </CardContent>
             </Card>
+
           </div>
         </div>
       </div>
