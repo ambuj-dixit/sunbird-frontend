@@ -7,49 +7,53 @@ All colors MUST be HSL.
 */
 
 @layer base {
-  :root {
-    /* School brand colors - formal blue theme */
-    --background: 0 0% 100%;
-    --foreground: 222 47% 11%;
+ :root {
+  /* Background / main text */
+  --background: 0 0% 100%;
+  --foreground: 222 47% 11%;
 
-    --card: 0 0% 100%;
-    --card-foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222 47% 11%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
 
-    /* Primary blue - school brand color (#0ea5e9) */
-    --primary: 199 89% 48%;
-    --primary-foreground: 0 0% 100%;
-    --primary-hover: 199 89% 42%;
-    
-    /* Navy accent for depth */
-    --secondary: 217 33% 17%;
-    --secondary-foreground: 0 0% 100%;
+  /* Primary — Formal Red (Clean, Bold, UI-safe) */
+  --primary: 0 80% 55%;            /* main red */
+  --primary-foreground: 0 0% 100%; /* white text on red */
+  --primary-hover: 0 80% 45%;      /* darker red on hover */
 
-    --muted: 210 40% 96%;
-    --muted-foreground: 215 16% 47%;
+  /* Secondary — Deep Red/Wine for depth */
+  --secondary: 0 65% 25%;
+  --secondary-foreground: 0 0% 100%;
 
-    --accent: 199 89% 48%;
-    --accent-foreground: 0 0% 100%;
+  --muted: 0 0% 96%;
+  --muted-foreground: 215 16% 47%;
 
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 0 0% 100%;
+  /* Accent — Slightly softer red for highlights */
+  --accent: 0 75% 50%;
+  --accent-foreground: 0 0% 100%;
 
-    --border: 214 32% 91%;
-    --input: 214 32% 91%;
-    --ring: 199 89% 48%;
+  /* Destructive — Keep same red family */
+  --destructive: 0 75% 50%;
+  --destructive-foreground: 0 0% 100%;
 
-    --radius: 0.5rem;
+  --border: 0 25% 88%;
+  --input: 0 25% 88%;
+  --ring: 0 80% 40%;               /* subtle red focus ring */
 
-    /* Footer colors */
-    --footer-bg: 220 13% 9%;
-    --footer-text: 0 0% 95%;
+  --radius: 0.5rem;
 
-    /* Animation timing */
-    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-    --transition-fast: all 0.2s ease-out;
-  }
+  /* Footer stays dark by default */
+  --footer-bg: 220 13% 9%;
+  --footer-text: 0 0% 95%;
+
+  /* Animations */
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: all 0.2s ease-out;
+}
+
+
 }
 
 @layer base {
