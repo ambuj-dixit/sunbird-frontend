@@ -1,11 +1,21 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Phone, Mail, MapPin, Clock, Facebook, Instagram, Youtube, Twitter } from "lucide-react";
+import { SiWhatsapp } from "react-icons/si";
 import { schoolInfo } from "@/data/sampleContent";
 
 export const Contact = () => {
+
+  const phoneDigits = schoolInfo.phone.replace(/[^0-9]/g, ""); 
+  const whatsappMessage = encodeURIComponent(
+    "Hello Sunbird Education Centre School, I would like to enquire about admissions. Please assist me."
+  );
+
+  const whatsappLink = `https://wa.me/${phoneDigits}?text=${whatsappMessage}`;
+
   const contactDetails = [
     { icon: Phone, label: "Phone", value: schoolInfo.phone, href: `tel:${schoolInfo.phone}` },
     { icon: Mail, label: "Email", value: schoolInfo.email, href: `mailto:${schoolInfo.email}` },
+    { icon: SiWhatsapp, label: "WhatsApp", value: schoolInfo.phone, href: whatsappLink },
     { icon: MapPin, label: "Address", value: schoolInfo.address, href: null },
     { icon: Clock, label: "Office Hours", value: "Mon - Fri: 8:00 AM - 4:00 PM", href: null },
   ];
@@ -26,13 +36,13 @@ export const Contact = () => {
           <h1 className="text-4xl md:text-5xl font-heading font-bold mb-4">Contact Us</h1>
           <div className="h-1 w-24 bg-primary mx-auto rounded mb-6" />
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Get in touch with us. We're here to answer your questions and help you join our community.
+            Get in touch with us. We're here to answer your questions.
           </p>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
 
-          {/* ================= GOOGLE FORM ================= */}
+          {/* GOOGLE FORM */}
           <Card>
             <CardContent className="p-0">
               <div className="w-full h-[700px] sm:h-[760px] md:h-[800px] lg:h-[830px] overflow-hidden rounded-lg">
@@ -46,7 +56,7 @@ export const Contact = () => {
             </CardContent>
           </Card>
 
-          {/* ================= RIGHT SIDE CONTENT ================= */}
+          {/* RIGHT SIDE CONTENT */}
           <div className="space-y-6">
 
             {/* Contact Info */}
@@ -58,7 +68,7 @@ export const Contact = () => {
                   {contactDetails.map((detail, index) => (
                     <div key={index} className="flex items-start gap-4">
                       <div className="h-12 w-12 rounded-full bg-primary/10 flex items-center justify-center">
-                        <detail.icon className="h-6 w-6 text-primary" />
+                        <detail.icon size={24} className="text-primary" />
                       </div>
 
                       <div className="flex-1">
@@ -67,6 +77,8 @@ export const Contact = () => {
                         {detail.href ? (
                           <a
                             href={detail.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
                             className="text-muted-foreground hover:text-primary transition-colors"
                           >
                             {detail.value}

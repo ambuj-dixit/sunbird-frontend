@@ -49,7 +49,6 @@ export const Footer = () => {
       payload.append("email", formData.email);
       payload.append("message", formData.message);
 
-      // Your Web3Forms Key
       payload.append("access_key", "f5ff5ff2-270c-4459-a169-0423ae660e69");
 
       const response = await fetch("https://api.web3forms.com/submit", {
