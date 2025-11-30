@@ -18,33 +18,33 @@ All colors MUST be HSL.
   --popover: 0 0% 100%;
   --popover-foreground: 222 47% 11%;
 
-  /* Primary — Formal Red (Clean, Bold, UI-safe) */
-  --primary: 0 80% 55%;            /* main red */
+  /* Primary — Soft Formal Red (Clean, Elegant, Not Shouting) */
+  --primary: 0 60% 50%;            /* muted red */
   --primary-foreground: 0 0% 100%; /* white text on red */
-  --primary-hover: 0 80% 45%;      /* darker red on hover */
+  --primary-hover: 0 60% 42%;      /* slightly darker soft red */
 
-  /* Secondary — Deep Red/Wine for depth */
-  --secondary: 0 65% 25%;
+  /* Secondary — deeper muted red for depth */
+  --secondary: 0 45% 30%;
   --secondary-foreground: 0 0% 100%;
 
   --muted: 0 0% 96%;
   --muted-foreground: 215 16% 47%;
 
-  /* Accent — Slightly softer red for highlights */
-  --accent: 0 75% 50%;
+  /* Accent — soft coral */
+  --accent: 0 55% 46%;
   --accent-foreground: 0 0% 100%;
 
-  /* Destructive — Keep same red family */
-  --destructive: 0 75% 50%;
+  /* Destructive — keep slightly stronger red for warnings */
+  --destructive: 0 70% 50%;
   --destructive-foreground: 0 0% 100%;
 
-  --border: 0 25% 88%;
-  --input: 0 25% 88%;
-  --ring: 0 80% 40%;               /* subtle red focus ring */
+  --border: 0 20% 88%;
+  --input: 0 20% 88%;
+  --ring: 0 45% 40%;                /* soft red focus ring */
 
   --radius: 0.5rem;
 
-  /* Footer stays dark by default */
+  /* Footer stays dark for readability */
   --footer-bg: 220 13% 9%;
   --footer-text: 0 0% 95%;
 
