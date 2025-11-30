@@ -6,9 +6,9 @@ import { aboutSchool, schoolInfo } from "@/data/sampleContent";
 
 export const AboutSchool = () => {
   const highlights = [
-    { icon: Calendar, label: "Established", value: "1995" },
-    { icon: Users, label: "Students", value: "2000+" },
-    { icon: BookOpen, label: "Faculty", value: "150+" },
+    { icon: Calendar, label: "Established", value: "2006" },
+    { icon: Users, label: "Students", value: "500+" },
+    { icon: BookOpen, label: "Faculty", value: "50+" },
     { icon: Award, label: "Board", value: "CBSE" },
   ];
 

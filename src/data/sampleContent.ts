@@ -1,7 +1,7 @@
 // SAMPLE DATA - Replace all content below with your actual school information
 
 export const schoolInfo = {
-  name: "Sun Bird Education Center",
+  name: "Sunbird Education Centre",
   tagline: "Nurturing Minds, Shaping Futures",
   phone: "+91-XXXXXXXXXX", // SAMPLE: Replace with actual phone
   email: "info@sunbird.edu.in", // SAMPLE: Replace with actual email
