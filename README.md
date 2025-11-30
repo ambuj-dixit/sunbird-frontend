@@ -254,4 +254,4 @@ Feel free to add pages, improve UI, or enhance functionality.
 
 📜 License
 
-This project is provided for school website development and educational purposes. Modify freely as required.
+This project is provided for school website development and educational purposes. Modify freely as required..

@@ -8,17 +8,19 @@ import { useToast } from "@/hooks/use-toast";
 
 export const Footer = () => {
   const { toast } = useToast();
+
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     message: "",
   });
+
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    
-    // Basic validation
+
+    // Validation
     if (!formData.name || !formData.email || !formData.message) {
       toast({
         title: "Error",
@@ -28,11 +30,11 @@ export const Footer = () => {
       return;
     }
 
-    // Email validation
+    // Email check
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailRegex.test(formData.email)) {
       toast({
-        title: "Error",
+        title: "Invalid Email",
         description: "Please enter a valid email address",
         variant: "destructive",
       });
@@ -40,16 +42,45 @@ export const Footer = () => {
     }
 
     setIsSubmitting(true);
-    
-    // Simulate form submission
-    await new Promise((resolve) => setTimeout(resolve, 1000));
-    
-    toast({
-      title: "Message Sent!",
-      description: "Thank you for contacting us. We'll get back to you soon.",
-    });
-    
-    setFormData({ name: "", email: "", message: "" });
+
+    try {
+      const payload = new FormData();
+      payload.append("name", formData.name);
+      payload.append("email", formData.email);
+      payload.append("message", formData.message);
+
+      // Your Web3Forms Key
+      payload.append("access_key", "f5ff5ff2-270c-4459-a169-0423ae660e69");
+
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: payload,
+      });
+
+      const data = await response.json();
+
+      if (data.success) {
+        toast({
+          title: "Message Sent",
+          description: "We received your message. We'll get back to you soon.",
+        });
+
+        setFormData({ name: "", email: "", message: "" });
+      } else {
+        toast({
+          title: "Failed",
+          description: "Something went wrong. Try again later.",
+          variant: "destructive",
+        });
+      }
+    } catch (err) {
+      toast({
+        title: "Network Error",
+        description: "Unable to send message. Check your internet connection.",
+        variant: "destructive",
+      });
+    }
+
     setIsSubmitting(false);
   };
 
@@ -64,9 +95,11 @@ export const Footer = () => {
     <footer className="bg-footer-bg text-footer-text">
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
           {/* Contact Form */}
           <div>
             <h3 className="text-xl font-heading font-bold mb-4">Send us a Message</h3>
+
             <form onSubmit={handleSubmit} className="space-y-4">
               <Input
                 placeholder="Your Name"
@@ -75,6 +108,7 @@ export const Footer = () => {
                 className="bg-background/10 border-border/20 text-footer-text placeholder:text-footer-text/50"
                 required
               />
+
               <Input
                 type="email"
                 placeholder="Your Email"
@@ -83,6 +117,7 @@ export const Footer = () => {
                 className="bg-background/10 border-border/20 text-footer-text placeholder:text-footer-text/50"
                 required
               />
+
               <Textarea
                 placeholder="Your Message"
                 value={formData.message}
@@ -90,8 +125,9 @@ export const Footer = () => {
                 className="bg-background/10 border-border/20 text-footer-text placeholder:text-footer-text/50 min-h-[100px]"
                 required
               />
-              <Button 
-                type="submit" 
+
+              <Button
+                type="submit"
                 className="w-full bg-primary hover:bg-primary-hover"
                 disabled={isSubmitting}
               >
@@ -101,7 +137,7 @@ export const Footer = () => {
             </form>
           </div>
 
-          {/* Contact Information */}
+          {/* Contact Info */}
           <div>
             <h3 className="text-xl font-heading font-bold mb-4">Contact Information</h3>
             <div className="space-y-4">
@@ -112,6 +148,7 @@ export const Footer = () => {
                   <p className="text-footer-text/80">{schoolInfo.phone}</p>
                 </div>
               </div>
+
               <div className="flex items-start gap-3">
                 <Mail className="h-5 w-5 mt-1 text-primary" />
                 <div>
@@ -119,6 +156,7 @@ export const Footer = () => {
                   <p className="text-footer-text/80">{schoolInfo.email}</p>
                 </div>
               </div>
+
               <div className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 mt-1 text-primary" />
                 <div>
@@ -160,7 +198,7 @@ export const Footer = () => {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Sun Bird Education Center location"
+                title="Location Map"
               />
             </div>
           </div>
