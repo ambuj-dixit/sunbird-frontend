@@ -9,10 +9,10 @@ export const schoolInfo = {
   
   // SAMPLE: Update with your actual social media handles
   socials: {
-    facebook: "https://facebook.com/sunbirdedu",
-    instagram: "https://instagram.com/sunbirdedu",
-    youtube: "https://youtube.com/@sunbirdedu",
-    twitter: "https://twitter.com/sunbirdedu",
+    facebook: "https://www.facebook.com/people/Sunbird-Education-Centre/61572996073740/?rdid=W4yXCmc8VB19r2vB&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1WfEm29Dy1%2F",
+    instagram: "https://www.instagram.com/sunbirdeducationcentre?igsh=aWQ5OHdtcXZyNmh0",
+    youtube: "https://youtube.com/@sunbirdeducationcentre?si=Ff-FEmlxHqOteXf_",
+    twitter: "https://x.com/sunbird2212?t=jLy3x_dg-5L1UEvY7wUQIQ&s=09",
   },
 
   // SAMPLE: Replace with actual Google Maps embed URL
