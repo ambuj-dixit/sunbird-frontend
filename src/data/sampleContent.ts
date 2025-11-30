@@ -3,9 +3,9 @@
 export const schoolInfo = {
   name: "Sunbird Education Centre",
   tagline: "Nurturing Minds, Shaping Futures",
-  phone: "+91-XXXXXXXXXX", // SAMPLE: Replace with actual phone
-  email: "info@sunbird.edu.in", // SAMPLE: Replace with actual email
-  address: "Sample Road, Sample City, State - 000000, India", // SAMPLE: Replace with actual address
+  phone: "+91-9305076203", // SAMPLE: Replace with actual phone
+  email: "sunbirdeducation56@gmail.com", // SAMPLE: Replace with actual email
+  address: "438, k block, Pulia 17, Yashoda Nagar, Kanpur, Uttar Pradesh 208011", // SAMPLE: Replace with actual address
   
   // SAMPLE: Update with your actual social media handles
   socials: {
@@ -16,13 +16,13 @@ export const schoolInfo = {
   },
 
   // SAMPLE: Replace with actual Google Maps embed URL
-  mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.123456789!2d77.1234567!3d28.1234567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDA3JzI0LjQiTiA3N8KwMDcnMjQuNCJF!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin",
+  mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3573.5562687457227!2d80.33432307455313!3d26.405519776953124!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399c478b3aa180cf%3A0xef931441b5a5700!2sSunbird%20Education%20Center!5e0!3m2!1sen!2sin!4v1764503460756!5m2!1sen!2sin",
 };
 
 // SAMPLE: Replace with actual academic session information
 export const academicSession = {
-  title: "Academic Session 2024-25",
-  content: "New session begins April 1st, 2024. Registration is now open for all classes from LKG to 8th. We invite parents to visit our campus and experience our world-class facilities. Limited seats available. Early bird discount applicable till March 15th.",
+  title: "Academic Session 2025-26",
+  content: "New session begins April 1st, 2025. Registration is now open for all classes from LKG to 8th. We invite parents to visit our campus and experience our world-class facilities. Limited seats available. Early bird discount applicable till March 15th.",
 };
 
 // SAMPLE: Replace with actual achievements

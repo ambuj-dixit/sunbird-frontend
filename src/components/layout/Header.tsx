@@ -52,17 +52,25 @@ export const Header = () => {
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           {/* Logo and school name */}
-          <Link to="/" className="flex items-center gap-3 group">
-            <div className="h-12 w-12 rounded-full bg-primary-foreground/10 flex items-center justify-center transition-transform group-hover:scale-110">
-              <span className="text-2xl font-bold text-primary-foreground">SB</span>
-            </div>
-            <div className="hidden sm:block">
-              <h1 className="text-xl font-heading font-bold text-primary-foreground leading-tight">
-                {schoolInfo.name}
-              </h1>
-              <p className="text-xs text-primary-foreground/80">{schoolInfo.tagline || "Excellence in Education"}</p>
-            </div>
-          </Link>
+        {/* Logo and school name */}
+<Link to="/" className="flex items-center gap-3 group" aria-label={`${schoolInfo.name} - Home`}>
+  <div className="h-12 w-12 rounded-full overflow-hidden flex items-center justify-center transition-transform group-hover:scale-110 bg-transparent">
+    <img
+      src="/logo.jpg"
+      alt={`${schoolInfo.name} logo`}
+      className="h-full w-full object-cover"
+      loading="lazy"
+      draggable={false}
+    />
+  </div>
+  <div className="hidden sm:block">
+    <h1 className="text-xl font-heading font-bold text-primary-foreground leading-tight">
+      {schoolInfo.name}
+    </h1>
+    <p className="text-xs text-primary-foreground/80">{schoolInfo.tagline || "Excellence in Education"}</p>
+  </div>
+</Link>
+
 
           {/* Desktop navigation */}
           <nav className="hidden lg:flex items-center gap-1">
