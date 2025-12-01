@@ -1,4 +1,27 @@
 // SAMPLE DATA - Replace all content below with your actual school information
+// Independence Day images
+import indep1 from "@/assets/gallery/independence1.jpg";
+import indep2 from "@/assets/gallery/independence2.jpg";
+import indep3 from "@/assets/gallery/independence3.jpg";
+import indep4 from "@/assets/gallery/independence4.jpg";
+
+// Annual Day images
+import annual1 from "@/assets/gallery/annual1.jpg";
+import annual2 from "@/assets/gallery/annual2.jpg";
+import annual3 from "@/assets/gallery/annual3.jpg";
+import annual4 from "@/assets/gallery/annual4.jpg";
+
+// School Trips
+import trip1 from "@/assets/gallery/trip1.jpg";
+import trip2 from "@/assets/gallery/trip2.jpg";
+import trip3 from "@/assets/gallery/trip3.jpg";
+import trip4 from "@/assets/gallery/trip4.jpg";
+
+// National Events
+import national1 from "@/assets/gallery/national1.jpg";
+import national2 from "@/assets/gallery/national2.jpg";
+import national3 from "@/assets/gallery/national3.jpg";
+import national4 from "@/assets/gallery/national4.jpg";
 
 export const schoolInfo = {
   name: "Sunbird Education Centre",
@@ -41,15 +64,15 @@ export const achievements = {
 // SAMPLE: Replace with actual messages and photos
 export const leadership = {
   principal: {
-    name: "Dr. Rajesh Kumar",
+    name: "Raj Kumar, Principal (Retd.), Government College",
     title: "Principal",
     image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop",
     message: "Welcome to Sun Bird Education Center. Our mission is to provide holistic education that nurtures young minds and prepares them for a bright future. We focus on academic excellence while fostering creativity, critical thinking, and strong values. Together, we shape tomorrow's leaders.",
   },
   manager: {
-    name: "Mrs. Priya Sharma",
+    name: "Er. Atul Kumar",
     title: "School Manager",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop",
+    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop",
     message: "At Sun Bird, we believe in creating a nurturing environment where every child can thrive. Our dedicated team works tirelessly to ensure the highest standards in education and care. We partner with parents to provide the best possible learning experience for your children.",
   },
 };
@@ -101,28 +124,28 @@ export const facilities = [
 // SAMPLE: Replace with actual gallery images
 export const galleryImages = {
   independenceDay: [
-    { url: "https://images.unsplash.com/photo-1534430480872-3498386e7856?w=800", caption: "Independence Day Celebration 2023", date: "August 15, 2023" },
-    { url: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800", caption: "Flag Hoisting Ceremony", date: "August 15, 2023" },
-    { url: "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800", caption: "Cultural Program", date: "August 15, 2023" },
-    { url: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800", caption: "Student Performances", date: "August 15, 2023" },
+    { url: indep1, caption: "Independence Day Celebration 2023", date: "August 15, 2025" },
+    { url: indep2, caption: "Flag Hoisting Ceremony", date: "August 15, 2025" },
+    { url: indep3, caption: "Cultural Program", date: "August 15, 2025" },
+    { url: indep4, caption: "Student Performances", date: "August 15, 2025" },
   ],
   annualDay: [
-    { url: "https://images.unsplash.com/photo-1511578314322-379afb476865?w=800", caption: "Annual Day Function 2024", date: "March 10, 2024" },
-    { url: "https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=800", caption: "Prize Distribution", date: "March 10, 2024" },
-    { url: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800", caption: "Dance Performance", date: "March 10, 2024" },
-    { url: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800", caption: "Drama Presentation", date: "March 10, 2024" },
+    { url: annual1, caption: "Annual Day Function 2024", date: "March 10, 2025" },
+    { url: annual2, caption: "Science Exibition", date: "March 10, 2025" },
+    { url: annual3, caption: "Science Exibition", date: "March 10, 2025" },
+    { url: annual4, caption: "Presentation", date: "March 10, 2025" },
   ],
   schoolTrips: [
-    { url: "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800", caption: "Educational Trip to Science Museum", date: "January 20, 2024" },
-    { url: "https://images.unsplash.com/photo-1476900543704-4312b78632f8?w=800", caption: "Nature Camp", date: "December 15, 2023" },
-    { url: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800", caption: "Historical Monument Visit", date: "November 5, 2023" },
-    { url: "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=800", caption: "Adventure Activity Camp", date: "October 10, 2023" },
+    { url: trip1, caption: "Trip", date: "January 20, 2025" },
+    { url: trip2, caption: "Camp", date: "December 15, 2025" },
+    { url: trip3, caption: "Visit", date: "November 5, 2025" },
+    { url: trip4, caption: "Activity Camp", date: "October 10, 2025" },
   ],
   nationalEvents: [
-    { url: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800", caption: "Republic Day Parade", date: "January 26, 2024" },
-    { url: "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800", caption: "Gandhi Jayanti Celebration", date: "October 2, 2023" },
-    { url: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800", caption: "Children's Day Activities", date: "November 14, 2023" },
-    { url: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800", caption: "Teacher's Day Celebration", date: "September 5, 2023" },
+    { url: national1, caption: "Christmas Celebration", date: "25 December, 2024" },
+    { url: national2, caption: "Cristmas Celebration", date: "25 December, 2024" },
+    { url: national3, caption: "Taekwondo Competition", date: "November 14, 2025" },
+    { url: national4, caption: "Taekwondo Competition", date: "november 14, 2025" },
   ],
 };
 

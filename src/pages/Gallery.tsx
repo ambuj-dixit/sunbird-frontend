@@ -30,8 +30,8 @@ export const Gallery = () => {
             <TabsTrigger value="all" className="py-3">All Photos</TabsTrigger>
             <TabsTrigger value="independence" className="py-3">Independence Day</TabsTrigger>
             <TabsTrigger value="annual" className="py-3">Annual Day</TabsTrigger>
-            <TabsTrigger value="trips" className="py-3">School Trips</TabsTrigger>
-            <TabsTrigger value="national" className="py-3">National Events</TabsTrigger>
+            <TabsTrigger value="trips" className="py-3">Educational Activities</TabsTrigger>
+            <TabsTrigger value="national" className="py-3">Events</TabsTrigger>
           </TabsList>
 
           <TabsContent value="all" className="mt-8">
@@ -63,9 +63,9 @@ export const Gallery = () => {
 
           <TabsContent value="trips" className="mt-8">
             <div className="mb-6 text-center">
-              <h2 className="text-2xl font-heading font-bold mb-2">Educational Trips</h2>
+              <h2 className="text-2xl font-heading font-bold mb-2">Educational Activities</h2>
               <p className="text-muted-foreground">
-                Learning beyond classrooms through excursions and educational tours
+                Learning beyond classrooms through creative activities
               </p>
             </div>
             <ImageGallery images={galleryImages.schoolTrips} columns={4} />
@@ -73,9 +73,9 @@ export const Gallery = () => {
 
           <TabsContent value="national" className="mt-8">
             <div className="mb-6 text-center">
-              <h2 className="text-2xl font-heading font-bold mb-2">National Observances</h2>
+              <h2 className="text-2xl font-heading font-bold mb-2">Cultural Observances</h2>
               <p className="text-muted-foreground">
-                Commemorating important national days and events with enthusiasm
+                Commemorating important days and events with enthusiasm
               </p>
             </div>
             <ImageGallery images={galleryImages.nationalEvents} columns={4} />
