@@ -35,6 +35,7 @@ export const Gallery = () => {
             <TabsTrigger value="annual" className="py-3">Annual Day</TabsTrigger>
             <TabsTrigger value="trips" className="py-3">Educational Activities</TabsTrigger>
             <TabsTrigger value="national" className="py-3">Events</TabsTrigger>
+            <TabsTrigger value="videos" className="py-3">Videos</TabsTrigger>
           </TabsList>
 
           <TabsContent value="all" className="mt-8">
