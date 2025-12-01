@@ -3,10 +3,13 @@ import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { ImageGallery } from "@/components/ui/ImageGallery";
 import { galleryImages } from "@/data/sampleContent";
+import YouTubeGallery from "@/components/ui/videos";
 
 export const Gallery = () => {
   const [activeTab, setActiveTab] = useState("all");
-
+  const API_KEY = import.meta.env.VITE_API_KEY;
+  const CHANNEL_ID = import.meta.env.VITE_CHANNEL_ID;
+  
   const allImages = [
     ...galleryImages.independenceDay,
     ...galleryImages.annualDay,
@@ -26,12 +29,13 @@ export const Gallery = () => {
         </div>
 
         <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
-          <TabsList className="grid w-full max-w-3xl mx-auto grid-cols-2 md:grid-cols-5 mb-8 h-auto">
+          <TabsList className="grid w-full max-w-4xl mx-auto grid-cols-2 md:grid-cols-6 mb-8 h-auto">
             <TabsTrigger value="all" className="py-3">All Photos</TabsTrigger>
             <TabsTrigger value="independence" className="py-3">Independence Day</TabsTrigger>
             <TabsTrigger value="annual" className="py-3">Annual Day</TabsTrigger>
             <TabsTrigger value="trips" className="py-3">School Trips</TabsTrigger>
             <TabsTrigger value="national" className="py-3">National Events</TabsTrigger>
+            <TabsTrigger value="videos" className="py-3">Videos</TabsTrigger>
           </TabsList>
 
           <TabsContent value="all" className="mt-8">
@@ -79,6 +83,16 @@ export const Gallery = () => {
               </p>
             </div>
             <ImageGallery images={galleryImages.nationalEvents} columns={4} />
+          </TabsContent>
+
+          <TabsContent value="videos" className="mt-8">
+            <div className="mb-6 text-center">
+              <h2 className="text-2xl font-heading font-bold mb-2">Video Gallery</h2>
+              <p className="text-muted-foreground">
+                Where every video tells a story
+              </p>
+            </div>
+            <YouTubeGallery apiKey={API_KEY} channelId={CHANNEL_ID} />
           </TabsContent>
         </Tabs>
       </div>
