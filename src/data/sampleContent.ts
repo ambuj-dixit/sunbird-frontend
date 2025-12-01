@@ -33,7 +33,7 @@ export const schoolInfo = {
   // SAMPLE: Update with your actual social media handles
   socials: {
     facebook: "https://www.facebook.com/people/Sunbird-Education-Centre/61572996073740/?rdid=W4yXCmc8VB19r2vB&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1WfEm29Dy1%2F",
-    instagram: "https://www.instagram.com/sunbirdeducationcentre?igsh=aWQ5OHdtcXZyNmh0",
+    instagram: "https://www.instagram.com/the_sunbird_education_centre?igsh=aWQ5OHdtcXZyNmh0",
     youtube: "https://youtube.com/@sunbirdeducationcentre?si=Ff-FEmlxHqOteXf_",
     twitter: "https://x.com/sunbird2212?t=jLy3x_dg-5L1UEvY7wUQIQ&s=09",
   },
