@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 📘 Sun Bird Education Center – Official Website
+=======
+📘 Sunbird Education Center – Official Website
+>>>>>>> 3afeba5 (typo fix)
 
 A fully responsive, modern, and futuristic school website built using React (TypeScript) and Tailwind CSS, designed for performance, modularity, and easy content editing.
 
